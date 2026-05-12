@@ -1,0 +1,56 @@
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: inter, sans-serif;
+}
+main {
+  background-color: hsl(233, 47%, 7%);
+  width: 800px;
+  height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.left {
+  background-color: hsl(244, 37%, 16%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  height: 300px;
+}
+.left > p {
+  margin: 0px 20px 18px 30px;
+  color: aliceblue;
+  opacity: 60%;
+  font-size: 0.8em;
+}
+.left h2 {
+  margin: 30px 20px 18px 30px;
+  color: aliceblue;
+}
+span {
+  color: blueviolet;
+}
+img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  margin-top: 5px;
+}
+.figures {
+  display: flex;
+  gap: 2em;
+}
+.figures p {
+  font-size: 0.7em;
+  color: aliceblue;
+  opacity: 60%;
+}
+.downboard {
+  margin-top: 10px;
+  color: aliceblue;
+}
