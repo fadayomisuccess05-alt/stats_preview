@@ -5,15 +5,9 @@ body {
   justify-content: center;
   align-items: center;
   font-family: inter, sans-serif;
-}
-main {
   background-color: hsl(233, 47%, 7%);
-  width: 800px;
-  height: 450px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
+
 .left {
   background-color: hsl(244, 37%, 16%);
   display: flex;
